@@ -861,3 +861,21 @@ button { font: inherit; }
   .pill { width: 100%; }                    /* full-width touch target */
   .tile__actions { flex-direction: column; align-items: stretch; width: 100%; max-width: 320px; }
 }
+
+/* ─── 회사 소개 칸의 특허 (2026-12-08) ─── */
+.patent-note { display: flex; gap: 22px; align-items: center; text-align: left; max-width: 640px; width: 100%; margin-top: 18px; padding: 20px 22px; border-radius: 18px; background: rgba(255, 255, 255, 0.07); }
+.patent-note__img { flex: 0 0 96px; display: block; }
+.patent-note__img img { width: 96px; height: auto; display: block; border-radius: 4px; }
+.patent-note__txt { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.patent-note__tag { margin: 0; font-size: 14px; font-weight: 600; color: var(--sky-link); }
+.patent-note__title { margin: 0; font-size: 19px; font-weight: 600; line-height: 1.35; color: #fff; word-break: keep-all; text-wrap: balance; }
+.patent-note__meta { margin: 0; font-size: 14px; color: rgba(255, 255, 255, 0.64); }
+.patent-note__line { margin: 4px 0 0; font-size: 15px; line-height: 1.5; color: rgba(255, 255, 255, 0.86); word-break: keep-all; text-wrap: pretty; }
+.patent-note__link { margin-top: 6px; font-size: 15px; color: var(--sky-link); text-decoration: none; }
+.patent-note__link:hover { text-decoration: underline; }
+@media (max-width: 560px) {
+  .patent-note { gap: 16px; padding: 16px; align-items: flex-start; }
+  .patent-note__img { flex-basis: 72px; }
+  .patent-note__img img { width: 72px; }
+  .patent-note__title { font-size: 17px; }
+}
